@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURORA GP — night snow pass, 4 tracks, 5 cars, 9 rivals</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #050914; height: 100%; overflow: hidden; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100vh; }
+  canvas { display: block; width: min(100vw, 177.78vh); height: min(100vh, 56.25vw); background: #0d1f3c; }
+  #help {
+    position: fixed; left: 10px; bottom: 8px; color: rgba(255,255,255,0.55);
+    font: 12px monospace; z-index: 2; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="help">AURORA GP — arrows/WASD drive · SPACE nitro · 1-4 track · C car · P pause · R restart · M mute</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
